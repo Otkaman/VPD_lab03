@@ -1,0 +1,17 @@
+#strings/
+strings/ascii
+strings/stdint_demo
+strings/types
+strings/utf8
+strings/wide
+
+#C
+*.o
+*.out
+*.exe
+*.dSYM/
+
+#Python
+__pycache__/
+*.pyc
+.venv/
