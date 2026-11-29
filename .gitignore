@@ -4,6 +4,7 @@ strings/stdint_demo
 strings/types
 strings/utf8
 strings/wide
+strings/identifiers
 
 #C
 *.o
