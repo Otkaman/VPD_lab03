@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Валидация</title>
+</head>
+<body>
+<form id="form" novalidate>
+  <p><label>ФИО: <input id="fio" placeholder="Иванов Иван Иванович"></label> <span id="fio-msg"></span></p>
+  <p><label>Группа: <input id="group" placeholder="М3О-304БВ-26"></label> <span id="group-msg"></span></p>
+  <p><label>Телефон: <input id="phone" placeholder="+7 (999) 123-45-67"></label> <span id="phone-msg"></span></p>
+  <p><label>E-mail: <input id="email" placeholder="user@example.org"></label> <span id="email-msg"></span></p>
+  <p><label>Дата: <input id="date" placeholder="2026-11-20"></label> <span id="date-msg"></span></p>
+  <p><label>URI: <input id="uri" placeholder="https://example.org/path"></label> <span id="uri-msg"></span></p>
+  <button type="submit">Проверить</button>
+</form>
+<script src="validation.js"></script>
+</body>
+</html>
