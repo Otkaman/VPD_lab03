@@ -7,11 +7,11 @@
 
 | Что | Версия |
 |---|---|
-| ОС | <Arch Linux> |
+| ОС | Arch Linux |
 | Компилятор C | <gcc --version / clang --version> |
 | Python | <python3 --version> |
 | Node.js | <node --version> |
-| Браузер | <Firefox> |
+| Браузер | Firefox |
 | Редактор | VS Code |
 | Кодировка файлов | UTF-8 (без BOM), переводы строк LF |
 
